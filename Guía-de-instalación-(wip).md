@@ -26,5 +26,12 @@ Actualizamos todos los packages:
 
 # Instalación de ROS
 
+## Agregar sources
+
+Para este paso es [conveniente conectarse por `ssh`]()
+
+
+# Conexión por `ssh`
+
 
 # Troubleshooting
