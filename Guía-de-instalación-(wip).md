@@ -9,10 +9,15 @@ La elección de sistema operativo es porque esta es la versión más reciente de
 # Packages útiles
 Ahora vamos a instalar (o asegurarnos de que estén instalados) algunos packages útiles: `vim` ([Docs](https://vimhelp.org/), a nuestra preferencia es mejor que `nano`), `byoubu` ([Docs](https://www.byobu.org/documentation), permite tener múltiples pestañas de consola), `git` ([Manual de referencia](https://git-scm.com/docs), sistema de control de versiones)
 Entonces, actualizamos la lista de packages de `apt`:
+
 `$ sudo apt update`
+
 Instalamos los packages ya mencionados:
+
 `$ sudo apt install vim byobu git -y` (el `-y` es opcional, significa que sí queremos instalar todos los requisitos y no importa cuanto espacio tomen)
+
 Actualizamos todos los packages:
+
 `$ sudo apt upgrade -y` (de nuevo, el `-y` es porque queremos actualizar todo lo que sea necesario)
 
 # Instalación de ROS
