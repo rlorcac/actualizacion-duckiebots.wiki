@@ -28,7 +28,7 @@ Actualizamos todos los packages:
 
 ## Agregar sources
 
-Para este paso es [conveniente conectarse por `ssh`]()
+Para este paso es conveniente [conectarse por `ssh`](# Conexión por `ssh`)
 
 
 # Conexión por `ssh`
