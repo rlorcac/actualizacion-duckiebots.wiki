@@ -106,7 +106,7 @@ Luego, en el computador, intentamos conectar a la RaspberryPi mediante `ssh`:
 
 Esto nos pedirá la contraseña de `duckiebot@duckiebot.local`, la que configuramos como `quackquack`
 
-Si todo funciona correctamente, veremos que nuestro user cambia de `user@hostname` a `duckiebot@duckiebot.local`
+Si todo funciona correctamente, veremos que nuestro user cambia de `user@hostname` a `duckiebot@duckiebot`
 
 Si esto no sucede, ver la sección de [troubleshooting para `ssh`](#ssh)
 
