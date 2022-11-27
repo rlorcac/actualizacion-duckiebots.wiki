@@ -14,11 +14,15 @@ Entonces, actualizamos la lista de packages de `apt`:
 
 Instalamos los packages ya mencionados:
 
-`$ sudo apt install vim byobu git -y` (el `-y` es opcional, significa que sí queremos instalar todos los requisitos y no importa cuanto espacio tomen)
+`$ sudo apt install vim byobu git -y`
+
+(el `-y` es opcional, significa que queremos instalar todos los requisitos y no importa cuanto espacio tomen)
 
 Actualizamos todos los packages:
 
-`$ sudo apt upgrade -y` (de nuevo, el `-y` es porque queremos actualizar todo lo que sea necesario)
+`$ sudo apt upgrade -y`
+
+(de nuevo, el `-y` es porque queremos actualizar todo lo que sea necesario)
 
 # Instalación de ROS
 
