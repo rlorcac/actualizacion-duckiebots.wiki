@@ -96,6 +96,11 @@ LC_ALL=
 Para este paso es conveniente [conectarse por `ssh`](#conexión-por-ssh) porque algunos comandos son bastante largos.
 
 
+## Instalar `rosdep`
+
+`$ sudo apt install python3-rosdep -y`
+
+
 # Conexión por `ssh`
 
 Primero, conectamos la RaspberryPi al computador mediante cable ethernet
