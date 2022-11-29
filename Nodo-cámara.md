@@ -1,0 +1,1 @@
+Usaremos [`raspicam2_node`](https://github.com/christianrauch/raspicam2_node)
