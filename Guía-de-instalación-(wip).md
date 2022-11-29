@@ -98,7 +98,7 @@ Para este paso es conveniente [conectarse por `ssh`](#conexión-por-ssh) porque 
 
 ## Instalar `rosdep`
 
-`$ sudo apt install python3-rosdep -y`
+`$ sudo apt install python3-rosdep2 -y`
 
 
 # Conexión por `ssh`
