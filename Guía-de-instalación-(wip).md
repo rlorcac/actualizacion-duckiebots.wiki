@@ -65,7 +65,7 @@ Actualizamos todos los packages:
 
 # Instalación de ROS
 
-La mayor parte de esta sección está basada en la [guía de instalación de ROS Humble (en inglés)](http://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
+La mayor parte de esta sección está basada en la [guía de instalación de ROS Humble (en inglés)](http://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) y se cubre además en la sección de la documentación [Instalación de ROS 2](https://github.com/rlorcac/actualizacion-duckiebots/wiki/Documentaci%C3%B3n#instalaci%C3%B3n-de-ros-2)
 
 Primero, nos aseguramos que el `locale` soporte UTF-8:
 
