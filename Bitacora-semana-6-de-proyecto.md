@@ -1,0 +1,1 @@
+Se instalo ROS 2 Humble en la raspberry, y funciona correctamente, ahora esta semana se dedica a portar el código de los nodos mas importantes de duckietown, los cuales son los de las ruedas, joystick, cinemática inversa y cámara, hasta ahora se logro portar e instalar los nodos de la cinemática inversa y joystick, los cuales son funcionales
