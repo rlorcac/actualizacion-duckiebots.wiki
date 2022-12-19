@@ -1,0 +1,3 @@
+Dentro de esta semana se tienen todos los nodos portados a ROS 2, pero a pesar de eso el duckiebot no se mueve, recibe la información que corresponde, y los nodos envían donde deben enviar pero este no se mueve, se esta investigando el origen del problema y se espera que este solucionado para la semana siguiente
+
+Las capacitaciones tenían unos errores al portarlas a ROS 2, por lo que en un principio estas no corrían, ahora ya arreglados esos errores, se testearon las capacitaciones 2 y 3 las cuales funcionan correctamente, para verificar su funcionamiento se vio la información de las velocidades que mandaba el nodo la cual era consistente con los inputs del joystick
